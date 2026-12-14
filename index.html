@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Torqline | Intelligence that runs vehicle repair</title>
+  <meta name="description" content="Torqline captures how expert technicians diagnose and fix vehicles through smart glasses, then turns every repair into structured knowledge your whole dealer service department can use. Concept design, not a real company." />
+  <meta name="theme-color" content="#101418" />
+  <meta name="color-scheme" content="dark" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Torqline | Intelligence that runs vehicle repair" />
+  <meta property="og:description" content="Your best technicians, in every bay. Expert repairs captured, structured and standardized for dealer service departments. Concept design, not a real company." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 01 · Navbar -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="brand" href="#top" aria-label="Torqline home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#1A2229" stroke="#35414A" />
+          <path d="M16 7.5a8.5 8.5 0 1 0 8.5 8.5" fill="none" stroke="#F3F5F6" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M24.5 16 21.6 13.4M24.5 16l2.6-2.9" fill="none" stroke="#F59A32" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="16" cy="16" r="2.4" fill="#F59A32" />
+        </svg>
+        <span class="brand__name">Torqline</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#customers">Customers</a>
+        <a href="#careers">Careers</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm" href="#demo">Book a demo</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav__menu" id="mobile-menu" aria-label="Mobile" hidden>
+      <a href="#product">Product</a>
+      <a href="#how">How it works</a>
+      <a href="#customers">Customers</a>
+      <a href="#careers">Careers</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 02 · Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__frame">
+        <picture class="hero__photo">
+          <source media="(max-width: 767px)" srcset="assets/hero-workshop-960.jpg" />
+          <img src="assets/hero-workshop.jpg" width="1672" height="941" alt="" fetchpriority="high" decoding="async" />
+        </picture>
+        <!-- Workshop / smart-glasses footage slot: add a compressed, muted MP4 to assets/ and set data-src. -->
+        <video class="hero__video" muted loop playsinline preload="none" poster="assets/hero-workshop.jpg" aria-hidden="true" data-src=""></video>
+        <div class="hero__grain" aria-hidden="true"></div>
+
+        <div class="hero__inner container">
+          <div class="hero__copy">
+            <p class="pill reveal"><span class="pill__tag">Concept</span>Repair intelligence for dealer service</p>
+            <h1 class="hero__title reveal" id="hero-title">
+              Your best technicians,
+              <span class="muted">in every bay.</span>
+            </h1>
+            <p class="hero__sub reveal">Torqline captures how expert technicians diagnose and fix vehicles, then turns every repair into knowledge your whole service department can use.</p>
+            <div class="hero__ctas reveal">
+              <a class="btn btn--primary" href="#demo">Book a demo
+                <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" /></svg>
+              </a>
+              <button class="btn btn--ghost" type="button" data-video-open>
+                <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" /><path d="m8.5 7.3 4.2 2.7-4.2 2.7z" class="fill" /></svg>
+                Watch the video
+              </button>
+            </div>
+            <ul class="hero__points reveal" aria-label="What Torqline does">
+              <li><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Hands-free capture through smart glasses</li>
+              <li><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Every repair structured to manufacturer spec</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal" aria-label="Illustrative product UI: a structured repair record created from smart-glasses capture">
+            <div class="hero__chip glass mono"><span class="rec"><i aria-hidden="true"></i>REC <span data-rec-clock>00:14:32</span></span><span>Smart glasses · Bay 07</span></div>
+            <article class="record glass" aria-label="Sample repair record">
+              <header class="record__head">
+                <span class="mono record__id">RPR-02481</span>
+                <span class="badge badge--ok"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Verified</span>
+              </header>
+              <dl class="record__fields">
+                <div><dt>Symptom</dt><dd>Engine vibration at idle</dd></div>
+                <div><dt>Diagnosis</dt><dd>Misfire detected on cylinder 3</dd></div>
+                <div><dt>Fix</dt><dd>Ignition coil replaced</dd></div>
+                <div><dt>Outcome</dt><dd>Idle stabilized; road test passed</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+        <div class="hero__status container mono" aria-hidden="true">
+          <span><i class="live"></i>Capturing in 12 bays</span>
+          <span>Illustrative product UI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Logo bar -->
+    <section class="logos" aria-labelledby="logos-title">
+      <div class="container">
+        <p class="logos__title" id="logos-title"><span class="mono eyebrow">Sample</span> Fictional dealer groups shown for concept purposes</p>
+        <ul class="logos__grid">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 12 5l8 13z" /></svg>Northgate Auto Group</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" /><path d="M5 12h14" /></svg>Harbor Line Motors</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3" /><path d="M9 15V9l6 6V9" /></svg>Ironwood Automotive</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18M6 17l4-9 3 5 2-3 3 7" /></svg>Summit Ridge Auto</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 8l7-4 7 4M5 16l7 4 7-4" /></svg>Lakeshore Dealer Co.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 14 0M12 5v7l4 3" /></svg>Redline Partners</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 04 · Problem -->
+    <section class="section problem" aria-labelledby="problem-title">
+      <div class="container problem__grid">
+        <div class="problem__copy">
+          <p class="eyebrow mono reveal">01 / The problem</p>
+          <h2 class="h2 reveal" id="problem-title">Repair knowledge retires <span class="muted">with your best technicians.</span></h2>
+          <p class="lead reveal">Service departments are short on technicians, and the people who know how to fix the hard jobs rarely write it down. When a senior tech leaves, years of diagnosis shortcuts and spec-level detail leave with them.</p>
+          <ul class="problem__points">
+            <li class="reveal">
+              <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.25" /><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5M16 11l5 5m0-5-5 5" /></svg></span>
+              <div><h3>Fewer technicians per bay</h3><p>More vehicles need service every day than there are qualified techs to work on them.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h10l4 4v10H5z" /><path d="M9 13h6M9 16h4M15 5v4h4" /></svg></span>
+              <div><h3>Know-how that lives in heads</h3><p>The fix for a tricky intermittent fault is usually a conversation, not a document.</p></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="stat-card reveal" aria-labelledby="stat-cap">
+          <div class="stat-card__top">
+            <span class="badge badge--sample mono">Sample data</span>
+            <span class="mono subtle">Illustrative statistic</span>
+          </div>
+          <p class="stat-card__num">1 <span>in</span> 3</p>
+          <figcaption id="stat-cap">senior technicians in a typical dealer group could retire within the next decade, taking undocumented repair knowledge with them.</figcaption>
+          <div class="stat-card__bar" aria-hidden="true">
+            <span style="--w: 33%"></span>
+          </div>
+          <div class="stat-card__legend mono" aria-hidden="true"><span>Near retirement</span><span>Rest of team</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 · How it works -->
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow mono reveal">02 / How it works</p>
+            <h2 class="h2 reveal" id="how-title">Capture. Structure. <span class="muted">Standardize.</span></h2>
+          </div>
+          <p class="lead reveal">Three steps turn one technician's repair into a record every bay can follow, without adding paperwork to the job.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step__top"><span class="mono step__num">01</span><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 10.5h19v3.5a3 3 0 0 1-3 3h-3l-1.5-2.5h-4L8.5 17h-3a3 3 0 0 1-3-3z" /><circle cx="7.5" cy="13.5" r="1.4" /><circle cx="16.5" cy="13.5" r="1.4" /></svg></span></div>
+            <h3>Capture</h3>
+            <p>Technicians wear smart glasses that record voice and video as they work.</p>
+            <div class="step__viz viz-wave" aria-hidden="true">
+              <span class="mono">REC 00:14:32</span>
+              <div class="wave wave--lg"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="step__top"><span class="mono step__num">02</span><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.75" /><path d="M5 6v6c0 1.5 3.1 2.75 7 2.75S19 13.5 19 12V6M5 12v6c0 1.5 3.1 2.75 7 2.75S19 19.5 19 18v-6" /></svg></span></div>
+            <h3>Structure</h3>
+            <p>Every repair becomes data on symptom, diagnosis, fix and outcome.</p>
+            <div class="step__viz viz-fields" aria-hidden="true">
+              <div><span class="mono">SYMPTOM</span><i style="--w:78%"></i></div>
+              <div><span class="mono">DIAGNOSIS</span><i style="--w:64%"></i></div>
+              <div><span class="mono">FIX</span><i style="--w:52%"></i></div>
+              <div><span class="mono">OUTCOME</span><i style="--w:70%"></i></div>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="step__top"><span class="mono step__num">03</span><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h11M8 12h11M8 19h11" /><path d="m3 5 1 1 2-2M3 12l1 1 2-2M3 19l1 1 2-2" /></svg></span></div>
+            <h3>Standardize</h3>
+            <p>Your team repairs to manufacturer spec, every time.</p>
+            <ul class="step__viz viz-checks" aria-hidden="true">
+              <li><span>Coil boot inspected</span><b class="mono">OK</b></li>
+              <li><span>Torque to 8.5 N·m</span><b class="mono">OK</b></li>
+              <li><span>Road test 10 min</span><b class="mono">OK</b></li>
+            </ul>
+          </li>
+        </ol>
+
+        <div class="capture">
+          <figure class="capture__pov reveal" aria-label="Illustrative smart-glasses view: replacing the ignition coil on cylinder 3">
+            <div class="pov">
+              <div class="pov__bar">
+                <span class="dot-row" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mono">Smart glasses · Bay 07</span>
+                <span class="rec mono"><i aria-hidden="true"></i>REC 00:14:32</span>
+              </div>
+              <div class="pov__view">
+                <img class="pov__scene" src="assets/pov-coil.jpg" width="1200" height="751" loading="lazy" decoding="async" alt="" />
+                <!-- HUD -->
+                <div class="hud" aria-hidden="true">
+                  <span class="hud__corner hud__corner--tl"></span><span class="hud__corner hud__corner--tr"></span>
+                  <span class="hud__corner hud__corner--bl"></span><span class="hud__corner hud__corner--br"></span>
+                  <div class="hud__target">
+                    <span class="hud__label mono">Ignition coil · Cyl 3</span>
+                  </div>
+                  <div class="hud__spec mono">Torque spec <b>8.5 N·m</b></div>
+                </div>
+                <div class="pov__transcript">
+                  <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <p><span class="mono">VOICE</span> “Misfire on three. Coil's cracked at the boot, swapping it now.”</p>
+                </div>
+              </div>
+            </div>
+
+            <figcaption class="mono subtle">What the glasses capture · illustrative</figcaption>
+          </figure>
+        <!-- Repair log -->
+        <div class="log reveal" aria-label="Sample repair log showing one repair moving through capture, structure and standardize">
+          <div class="log__head mono">
+            <span class="dot-row" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>torqline / bay-07 / RPR-02481</span>
+            <span class="badge badge--sample">Sample data</span>
+          </div>
+          <div class="log__body">
+            <ol class="log__lines mono" data-log>
+              <li><time>09:41:02</time><b class="t-cap">capture</b><span>Session started · smart glasses paired to Bay 07</span></li>
+              <li><time>09:43:17</time><b class="t-cap">capture</b><span>Voice note: “Rough idle, shakes worse with A/C on.”</span></li>
+              <li><time>09:51:40</time><b class="t-str">structure</b><span>Symptom tagged · engine vibration at idle</span></li>
+              <li><time>09:58:06</time><b class="t-str">structure</b><span>Diagnosis · misfire on cylinder 3, coil boot cracked</span></li>
+              <li><time>10:07:55</time><b class="t-std">standardize</b><span>Coil replaced · torqued to 8.5 N·m (matches OEM spec)</span></li>
+              <li><time>10:21:30</time><b class="t-ok">verified</b><span>Road test passed · record added to knowledge base</span></li>
+            </ol>
+            <aside class="log__summary">
+              <p class="mono subtle">Result</p>
+              <p class="log__result"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" /><path d="m6.8 10.3 2.2 2.2 4.3-4.6" /></svg>Repaired to spec</p>
+              <dl>
+                <div><dt>Time in bay</dt><dd class="mono">40 min</dd></div>
+                <div><dt>Steps captured</dt><dd class="mono">14</dd></div>
+                <div><dt>Similar repairs found</dt><dd class="mono">212</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Dealer outcomes -->
+    <section class="section outcomes" aria-labelledby="outcomes-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow mono reveal">03 / Outcomes</p>
+            <h2 class="h2 reveal" id="outcomes-title">What changes in <span class="muted">your service department.</span></h2>
+          </div>
+          <p class="lead reveal">Built for Fixed Ops Directors and Service Managers who need every store to work like their best one.</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile--wide reveal">
+            <div class="tile__text">
+              <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4.5a4 4 0 0 0-5 5L4 15l5 5 5.5-5.5a4 4 0 0 0 5-5L17 12l-5-5z" /></svg></span>
+              <h3>More consistent repairs</h3>
+              <p>Every technician follows the same proven path for the same concern, so fewer vehicles come back.</p>
+            </div>
+            <figure class="mini-chart" aria-label="Sample chart: comebacks per 100 repair orders fall from 4.8 to 2.1 over six months">
+              <figcaption class="mono"><span>Comebacks per 100 ROs</span><span class="badge badge--sample">Sample</span></figcaption>
+              <div class="bars" aria-hidden="true">
+                <span style="--h:96%"><b>4.8</b></span><span style="--h:84%"></span><span style="--h:70%"></span><span style="--h:60%"></span><span style="--h:50%"></span><span class="is-accent" style="--h:42%"><b>2.1</b></span>
+              </div>
+              <div class="bars__axis mono" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+            </figure>
+          </article>
+
+          <article class="tile reveal">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9l8-5 8 5v10" /><path d="M9 19v-5h6v5" /></svg></span>
+            <h3>New technicians ready faster</h3>
+            <p>Step-by-step repairs from senior techs guide newer hires through jobs they haven't seen before.</p>
+            <ol class="mini-steps mono" aria-hidden="true">
+              <li class="is-done">Pull coil pack</li>
+              <li class="is-done">Inspect boot</li>
+              <li class="is-now">Torque to spec</li>
+            </ol>
+          </article>
+
+          <article class="tile reveal">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 12 16 8M12 4v2M4 12h2M18 12h2" /></svg></span>
+            <h3>Aligned with manufacturer spec</h3>
+            <p>Torque values, procedures and test steps are checked against OEM specs on every record.</p>
+            <ul class="chips mono" aria-hidden="true">
+              <li>8.5 N·m</li><li>Proc. 03-114</li><li class="is-ok">Spec match</li>
+            </ul>
+          </article>
+
+          <article class="tile tile--wide reveal">
+            <div class="tile__text">
+              <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V10M12 16V6M17 16v-4" /></svg></span>
+              <h3>Better repair-operation data</h3>
+              <p>See which concerns take longest, where comebacks start and which fixes work, across every store.</p>
+            </div>
+            <figure class="mini-table" aria-label="Sample table of average diagnosis time by concern">
+              <figcaption class="mono"><span>Avg. diagnosis time</span><span class="badge badge--sample">Sample</span></figcaption>
+              <table>
+                <tbody>
+                  <tr><th scope="row">Rough idle</th><td><span class="meter" style="--w:72%"></span></td><td class="mono">26m</td></tr>
+                  <tr><th scope="row">No-start, cold</th><td><span class="meter" style="--w:58%"></span></td><td class="mono">21m</td></tr>
+                  <tr><th scope="row">Brake noise</th><td><span class="meter" style="--w:34%"></span></td><td class="mono">12m</td></tr>
+                </tbody>
+              </table>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · Product visualization -->
+    <section class="section product" id="product" aria-labelledby="product-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow mono reveal">04 / Product</p>
+          <h2 class="h2 reveal" id="product-title">Every repair, <span class="muted">on one screen.</span></h2>
+          <p class="lead reveal">Service managers see what was captured today, which repairs are verified and exactly how each one was done.</p>
+        </div>
+
+        <div class="dash reveal" role="img" aria-label="Illustrative dashboard: today's repair metrics, a list of recent repairs and the detail of repair RPR-02481 with symptom, diagnosis, fix and outcome">
+          <div class="dash__chrome">
+            <span class="dot-row" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="mono">Torqline · Service operations</span>
+            <span class="dash__note mono">Illustrative product UI · Sample data</span>
+          </div>
+          <div class="dash__body">
+            <aside class="dash__side" aria-hidden="true">
+              <div class="dash__store"><span class="avatar avatar--xs">NG</span><div><b>Northgate Auto</b><small>Store 04 · Fictional</small></div></div>
+              <ul>
+                <li class="is-active"><svg class="icon" viewBox="0 0 20 20"><rect x="3" y="3" width="6" height="6" rx="1.5" /><rect x="11" y="3" width="6" height="6" rx="1.5" /><rect x="3" y="11" width="6" height="6" rx="1.5" /><rect x="11" y="11" width="6" height="6" rx="1.5" /></svg>Overview</li>
+                <li><svg class="icon" viewBox="0 0 20 20"><path d="M12 3.5a3.5 3.5 0 0 0-4.3 4.3L3 12.5 7.5 17l4.7-4.7A3.5 3.5 0 0 0 16.5 8l-2 2-4.5-4.5z" /></svg>Repairs</li>
+                <li><svg class="icon" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3" /><path d="M4 17c.8-3 3.2-4.5 6-4.5s5.2 1.5 6 4.5" /></svg>Technicians</li>
+                <li><svg class="icon" viewBox="0 0 20 20"><path d="M4 4h9l3 3v9H4z" /><path d="M7 10h6M7 13h4" /></svg>Knowledge</li>
+                <li><svg class="icon" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.5" /><path d="m10 10 3-3" /></svg>OEM specs</li>
+              </ul>
+            </aside>
+
+            <div class="dash__main">
+              <div class="dash__title">
+                <div><h3>Overview</h3><p class="mono subtle">Today · 6 bays active</p></div>
+                <span class="seg mono" aria-hidden="true"><span class="is-on">Today</span><span>7d</span><span>30d</span></span>
+              </div>
+
+              <div class="kpis">
+                <div class="kpi"><p class="kpi__label">Repairs captured</p><p class="kpi__value">142</p><p class="kpi__delta is-up mono">▲ 12 vs last Tue</p></div>
+                <div class="kpi"><p class="kpi__label">First-time fix rate</p><p class="kpi__value">91.4%</p><p class="kpi__delta is-up mono">▲ 2.1 pts vs 30d avg</p></div>
+                <div class="kpi"><p class="kpi__label">Avg. time to diagnose</p><p class="kpi__value">18m</p><p class="kpi__delta is-up mono">▼ 4m vs 30d avg</p></div>
+                <div class="kpi"><p class="kpi__label">Awaiting review</p><p class="kpi__value">7</p><p class="kpi__delta mono">Oldest 42m ago</p></div>
+              </div>
+
+              <div class="dash__split">
+                <div class="panel">
+                  <div class="panel__head"><h4>Recent repairs</h4><span class="mono subtle">Live</span></div>
+                  <table class="rtable">
+                    <thead><tr><th scope="col">ID</th><th scope="col">Concern</th><th scope="col" class="hide-md">Tech</th><th scope="col">Status</th></tr></thead>
+                    <tbody>
+                      <tr class="is-selected"><td class="mono">RPR-02481</td><td>Vibration at idle</td><td class="hide-md">T. Alvarez</td><td><span class="badge badge--ok">Verified</span></td></tr>
+                      <tr><td class="mono">RPR-02480</td><td>Brake squeal, front</td><td class="hide-md">J. Kim</td><td><span class="badge badge--warn">In review</span></td></tr>
+                      <tr><td class="mono">RPR-02479</td><td>No-start, cold</td><td class="hide-md">M. Osei</td><td><span class="badge badge--live">Capturing</span></td></tr>
+                      <tr><td class="mono">RPR-02478</td><td>A/C blows warm</td><td class="hide-md">R. Patel</td><td><span class="badge badge--ok">Verified</span></td></tr>
+                      <tr><td class="mono">RPR-02477</td><td>Check-engine light</td><td class="hide-md">T. Alvarez</td><td><span class="badge badge--ok">Verified</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <article class="panel detail">
+                  <div class="panel__head">
+                    <div><p class="mono subtle">RPR-02481 · Bay 07</p><h4>Midsize SUV · 2.5L I4</h4></div>
+                    <span class="badge badge--ok"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Verified</span>
+                  </div>
+                  <dl class="detail__fields">
+                    <div class="reveal-card"><dt class="mono">Symptom</dt><dd>Engine vibration at idle</dd></div>
+                    <div class="reveal-card"><dt class="mono">Diagnosis</dt><dd>Misfire detected on cylinder 3</dd></div>
+                    <div class="reveal-card"><dt class="mono">Fix</dt><dd>Ignition coil replaced</dd></div>
+                    <div class="reveal-card"><dt class="mono">Outcome</dt><dd>Idle stabilized; road test passed</dd></div>
+                  </dl>
+                  <div class="detail__foot mono">
+                    <span>Spec 8.5 N·m <b class="ok">✓ match</b></span>
+                    <span>12 min video · 41 voice notes</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="callouts">
+          <li class="reveal"><span class="mono">01</span><div><h3>Structured automatically</h3><p>Voice and video become symptom, diagnosis, fix and outcome fields.</p></div></li>
+          <li class="reveal"><span class="mono">02</span><div><h3>Checked against spec</h3><p>Torque values and procedures are matched to manufacturer data.</p></div></li>
+          <li class="reveal"><span class="mono">03</span><div><h3>Searchable across stores</h3><p>Find how a concern was fixed at any rooftop in the group.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 08 · Sample traction -->
+    <section class="section traction" aria-labelledby="traction-title">
+      <div class="container">
+        <div class="traction__head">
+          <h2 class="h3 reveal" id="traction-title">Torqline in numbers</h2>
+          <span class="badge badge--sample mono reveal">Sample data · not real metrics</span>
+        </div>
+        <dl class="metrics">
+          <div class="metric reveal"><dt>Dealerships</dt><dd><span data-count="80">80</span>+</dd></div>
+          <div class="metric reveal"><dt>Repairs a day</dt><dd><span data-count="4000">4,000</span></dd></div>
+          <div class="metric reveal"><dt>Repairs captured</dt><dd><span data-count="50000">50,000</span>+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 09 · Testimonial -->
+    <section class="section quote" id="customers" aria-labelledby="quote-title">
+      <div class="container">
+        <figure class="quote__card reveal">
+          <div class="quote__dots" aria-hidden="true"></div>
+          <p class="eyebrow mono" id="quote-title"><span class="badge badge--sample">Sample testimonial</span> Fictional customer story</p>
+          <blockquote>
+            <p>Our newest techs now fix rough-idle concerns the way our twenty-year master tech does. <span class="muted">It's the first tool that keeps his knowledge in the building.</span></p>
+          </blockquote>
+          <figcaption class="quote__foot">
+            <div class="quote__person">
+              <span class="avatar" aria-hidden="true">DR</span>
+              <div><b>Daniel Reyes</b><span>Fixed Ops Director, Northgate Auto Group</span></div>
+            </div>
+            <dl class="quote__stats">
+              <div><dt>Fewer comebacks</dt><dd>38%</dd></div>
+              <div><dt>Stores live</dt><dd>9</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 10 · Vision -->
+    <section class="section vision" aria-labelledby="vision-title">
+      <div class="container">
+        <div class="vision__panel reveal">
+          <div class="vision__grid" aria-hidden="true"></div>
+          <div class="vision__copy">
+            <p class="badge badge--vision mono">Future vision · not a current product</p>
+            <h2 class="h2" id="vision-title">From technicians <span class="muted">to robots.</span></h2>
+            <p class="lead">Every repair captured today is a precise record of what a skilled person saw, decided and did. Over time, that structured context could help robotic systems assist with the same repairs. That is our long-term direction, not something Torqline does today. For now, the focus is on the people in your bays.</p>
+          </div>
+          <ol class="timeline">
+            <li class="is-now"><span class="mono">Today</span><h3>Capture expert repairs</h3><p>Smart glasses and structured records.</p></li>
+            <li><span class="mono">Next</span><h3>Guide every technician</h3><p>Proven steps in every bay.</p></li>
+            <li class="is-future"><span class="mono">Future</span><h3>Context for robotics</h3><p>A research direction, not a product.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 · Team & careers -->
+    <section class="section team" id="careers" aria-labelledby="team-title">
+      <div class="container team__grid">
+        <div>
+          <p class="eyebrow mono reveal">05 / Team</p>
+          <h2 class="h2 reveal" id="team-title">Built by people <span class="muted">who've worked the bays.</span></h2>
+          <p class="lead reveal">A small team in San Francisco, CA. Founders and roles below are fictional.</p>
+          <ul class="founders">
+            <li class="founder reveal">
+              <span class="avatar avatar--lg avatar--a" aria-hidden="true">MO</span>
+              <div><h3>Maya Okafor</h3><p class="mono subtle">Co-founder & CEO</p><p>Former master technician and service manager across three dealer stores.</p></div>
+            </li>
+            <li class="founder reveal">
+              <span class="avatar avatar--lg avatar--b" aria-hidden="true">EL</span>
+              <div><h3>Ethan Lindqvist</h3><p class="mono subtle">Co-founder & CTO</p><p>Built computer-vision systems for wearable devices and field operations.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="roles reveal">
+          <div class="roles__head">
+            <h3>Open roles</h3>
+            <span class="badge badge--sample mono">Sample roles</span>
+          </div>
+          <ul>
+            <li><a href="mailto:careers@torqline.example?subject=Founding%20ML%20Engineer"><span><b>Founding ML Engineer</b><small>Engineering</small></span><span class="mono subtle">San Francisco · On-site</span><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7" /></svg></a></li>
+            <li><a href="mailto:careers@torqline.example?subject=Field%20Deployment%20Lead"><span><b>Field Deployment Lead</b><small>Operations</small></span><span class="mono subtle">US · Travel</span><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7" /></svg></a></li>
+            <li><a href="mailto:careers@torqline.example?subject=Product%20Designer"><span><b>Product Designer</b><small>Design</small></span><span class="mono subtle">San Francisco · Hybrid</span><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7" /></svg></a></li>
+            <li><a href="mailto:careers@torqline.example?subject=Dealer%20Success%20Manager"><span><b>Dealer Success Manager</b><small>Customer</small></span><span class="mono subtle">Remote · US</span><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7" /></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 · Closing CTA + demo form -->
+    <section class="section cta" id="demo" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__card">
+          <canvas class="cta__canvas" data-gradient="cta" aria-hidden="true"></canvas>
+          <div class="cta__shade" aria-hidden="true"></div>
+          <div class="cta__copy">
+            <p class="eyebrow mono">Book a demo</p>
+            <h2 class="h2" id="cta-title">See Torqline in your service department.</h2>
+            <p class="lead">A 30-minute walkthrough with sample repair records from a store like yours.</p>
+            <ul class="cta__points">
+              <li><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>See a repair go from glasses to record</li>
+              <li><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Review the service-ops dashboard</li>
+              <li><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7" /></svg>Plan a pilot in one or two bays</li>
+            </ul>
+          </div>
+
+          <div class="form-wrap">
+            <form class="form" novalidate data-demo-form>
+              <div class="form__row">
+                <div class="field">
+                  <label for="f-name">Full name</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required />
+                  <p class="field__error" id="f-name-err">Enter your name.</p>
+                </div>
+                <div class="field">
+                  <label for="f-email">Work email</label>
+                  <input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@dealergroup.com" required />
+                  <p class="field__error" id="f-email-err">Enter an email like name@dealergroup.com.</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-group">Dealer group</label>
+                <input id="f-group" name="group" type="text" autocomplete="organization" required />
+                <p class="field__error" id="f-group-err">Enter your dealer group's name.</p>
+              </div>
+              <div class="form__row">
+                <div class="field">
+                  <label for="f-role">Your role</label>
+                  <select id="f-role" name="role" required>
+                    <option value="">Choose a role</option>
+                    <option>Fixed Ops Director</option>
+                    <option>Service Manager</option>
+                    <option>Dealer group owner</option>
+                    <option>Other</option>
+                  </select>
+                  <p class="field__error" id="f-role-err">Choose your role.</p>
+                </div>
+                <div class="field">
+                  <label for="f-stores">Number of stores</label>
+                  <select id="f-stores" name="stores" required>
+                    <option value="">Choose a range</option>
+                    <option>1–5</option>
+                    <option>6–20</option>
+                    <option>21–50</option>
+                    <option>50+</option>
+                  </select>
+                  <p class="field__error" id="f-stores-err">Choose how many stores you run.</p>
+                </div>
+              </div>
+              <button class="btn btn--primary btn--block" type="submit">Book a demo</button>
+              <p class="form__note">Concept form. Nothing is sent or stored.</p>
+            </form>
+
+            <div class="form-success" hidden data-demo-success tabindex="-1">
+              <span class="form-success__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8 12.3 2.7 2.7L16.2 9.5" /></svg></span>
+              <h3>Thanks, <span data-success-name>there</span>. Your demo request is in.</h3>
+              <p>In a live product, a Torqline specialist would email you within one business day. This is a concept, so nothing was sent.</p>
+              <button class="btn btn--ghost" type="button" data-demo-reset>Edit details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13 · Footer -->
+  <footer class="footer" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__intro">
+          <h2 class="footer__statement" id="footer-title">Your best technicians, <span class="muted">in every bay.</span></h2>
+          <div class="footer__contact">
+            <p class="mono subtle">Talk to us</p>
+            <a class="footer__email" href="mailto:hello@torqline.example">hello@torqline.example</a>
+            <a class="footer__phone mono" href="tel:+14155550142">+1 (415) 555-0142</a>
+            <p class="subtle">San Francisco, CA</p>
+          </div>
+        </div>
+        <nav class="footer__cols" aria-label="Footer">
+          <div><p class="mono">Product</p><ul><li><a href="#how">How it works</a></li><li><a href="#product">Dashboard</a></li><li><a href="#customers">Customers</a></li><li><a href="#demo">Book a demo</a></li></ul></div>
+          <div><p class="mono">Company</p><ul><li><a href="#careers">Team</a></li><li><a href="#careers">Careers</a></li><li><a href="mailto:hello@torqline.example">Contact</a></li></ul></div>
+          <div><p class="mono">Legal</p><ul><li><a href="#privacy" data-placeholder>Privacy Policy</a></li></ul></div>
+          <div><p class="mono">Connect</p><ul><li><a href="#linkedin" data-placeholder>LinkedIn</a></li><li><a href="mailto:hello@torqline.example">Email</a></li></ul></div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom mono">
+        <span>© 2026 Torqline (fictional)</span>
+        <span class="footer__disclaimer">Concept design, not a real company.</span>
+        <span class="footer__status"><i class="live"></i>All bays capturing · sample</span>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">Torqline</div>
+  </footer>
+
+  <!-- Video dialog -->
+  <dialog class="video-dialog" data-video-dialog aria-labelledby="video-title">
+    <div class="video-dialog__head">
+      <h2 id="video-title">Torqline in 60 seconds</h2>
+      <button class="icon-btn" type="button" aria-label="Close video" data-video-close>
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" /></svg>
+      </button>
+    </div>
+    <div class="video-dialog__body">
+      <div class="video-dialog__placeholder">
+        <span class="mono">Placeholder</span>
+        <p>The product film hasn't been produced yet. In the final page, this plays a muted, captioned walkthrough of a repair captured through smart glasses.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast mono" role="status" aria-live="polite" data-toast hidden></div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
