@@ -50,3 +50,16 @@ The hero has a muted, looping `<video>` slot that uses the hero photo as its pos
 ## Motion and accessibility
 
 Scroll reveals, the repair log and the closing-CTA WebGL gradient all respect `prefers-reduced-motion`. The gradient pauses when off-screen or when the tab is hidden. Status is never shown by colour alone, every input has a visible label, and the form validates on blur with plain-language errors.
+
+## Dashboard (concept product UI)
+
+`dashboard/` holds a concept of the Torqline app a Service Manager would use, in the same visual language: icon rail, breadcrumb with status, tabs, bordered cards, mono data labels. Light by default with a dark mode toggle.
+
+- `#overview`: key numbers, live bays, repairs heatmap (time in bay by start time), repairs started per 15 minutes, review queue, diagnosis time by concern
+- `#repairs`: searchable, filterable, sortable list with pagination and an empty state
+- `#repair/RPR-02481`: one repair with Record, Timeline, Capture and Spec check tabs
+- `#technicians`: sortable team table with 7-day sparklines
+- `#knowledge`: proven fixes, searchable
+- `⌘K` / `Ctrl+K`: jump to a page or repair
+
+All data comes from `dashboard/data.js`, generated from a fixed seed. It is sample data.
